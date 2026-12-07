@@ -5,7 +5,7 @@
 source:
   host: 192.168.0.99
   path: /home/robot/Work/system/robot_config_new_left/DeviceConfig.yaml
-  sha256: a542dc92c51e2822e78dcfc385a90f925a909ebd70072fab0b5ab75d4e0c2bab
+  sha256: f80bad028ba687fea30460c2c7e7864110bcd52e0fd92141af3bbe3512370d49
 transport:
   robot_ip: 192.168.0.99
   state_port: 8000

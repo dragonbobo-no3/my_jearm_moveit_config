@@ -39,7 +39,9 @@ SIM_DRIVER_MAX_ACCELERATION = 20.0
 # following 0.25 < native physical build caps 3.0 / 20 / 0.3.
 PHYSICAL_PLANNING_VELOCITY = {'joint1': 1.5, 'joint2': 1.5, 'joint3': 1.8, 'joint4': 1.8,
                               'joint5': 1.8, 'joint6': 2.0, 'joint7': 2.0}
-PHYSICAL_PLANNING_ACCELERATION = 6.0
+# Keep below 6.0 so JTC cubic-spline overshoot on dense Cartesian IK paths
+# (~2.3x amplification) stays safely inside PHYSICAL_DRIVER_MAX_ACCELERATION (12.0).
+PHYSICAL_PLANNING_ACCELERATION = 4.2
 PHYSICAL_DRIVER_MAX_VELOCITY = 2.4
 PHYSICAL_DRIVER_MAX_ACCELERATION = 12.0
 # Planning/IK bounds sit this far inside the driver/native hard bounds (rad):

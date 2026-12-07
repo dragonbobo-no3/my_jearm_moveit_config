@@ -126,7 +126,7 @@ static bool physical_environment_verified(void)
     /* No implicit physical fallback. Require the original launcher's inherited
      * session lock, actual EtherCAT device, non-simulation profile and pinned
      * user-tuned configuration. This is NOT a certified safety interlock. */
-    const char *device_sha = "a542dc92c51e2822e78dcfc385a90f925a909ebd70072fab0b5ab75d4e0c2bab";
+    const char *device_sha = "f80bad028ba687fea30460c2c7e7864110bcd52e0fd92141af3bbe3512370d49";
     const char *bus_sha = "425db50795d4e2e9fc44e4005e7dcf797e677c7d4fa87a135236a449a5f6ab84";
     struct stat device, null_device, lock, inherited;
     if (strcmp(PROFILE_ROOT, "/home/robot/Work/system/robot_config_new_left") ||

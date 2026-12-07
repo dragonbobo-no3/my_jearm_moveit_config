@@ -173,6 +173,10 @@ def _launch_setup(context):
                          'ik_service_name': '/compute_ik',
                          'state_validity_service_name': '/check_state_validity'}], output='screen',
         ),
+        Node(
+            package='my_jearm_moveit_config', executable='moveit_error_logger.py',
+            output='screen',
+        ),
     ]
     if waist == 'feedback':
         # Read-only CAN waist feedback (controller mk2_waist_server); never commands.
